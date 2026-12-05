@@ -32,8 +32,22 @@ function FeaturedProjectCard({ project, index }: { project: Project; index: numb
     >
       {/* Visual side */}
       <div className="relative group">
-        <div className="relative overflow-hidden rounded-2xl border border-border-subtle bg-bg-card aspect-[4/3]">
-          {project.image ? (
+        <div
+          className={`relative overflow-hidden rounded-2xl border border-border-subtle group-hover:border-border-medium transition-colors duration-300 bg-bg-card ${
+            project.video ? 'aspect-video bg-black shadow-xl shadow-black/30' : 'aspect-[4/3]'
+          }`}
+        >
+          {project.video ? (
+            <video
+              src={project.video}
+              poster={project.poster}
+              controls
+              playsInline
+              preload="metadata"
+              aria-label={`${project.title} demo video`}
+              className="w-full h-full object-cover"
+            />
+          ) : project.image ? (
             <img
               src={project.image}
               alt={project.title}
@@ -43,8 +57,10 @@ function FeaturedProjectCard({ project, index }: { project: Project; index: numb
           ) : (
             <ProjectVisual projectId={project.id} />
           )}
-          {/* Hover overlay */}
-          <div className="absolute inset-0 bg-bg-primary/0 group-hover:bg-bg-primary/20 transition-colors duration-300" />
+          {/* Hover overlay for non-video visuals */}
+          {!project.video && (
+            <div className="absolute inset-0 bg-bg-primary/0 group-hover:bg-bg-primary/20 transition-colors duration-300 pointer-events-none" />
+          )}
         </div>
       </div>
 

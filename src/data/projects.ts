@@ -20,6 +20,8 @@ export interface Project {
   liveNote?: string;
   caseStudyUrl?: string;
   image?: string;
+  video?: string;
+  poster?: string;
   featured: boolean;
   year?: string;
   status?: 'completed' | 'in-progress' | 'concept';
@@ -35,6 +37,8 @@ export const projects: Project[] = [
     tech: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'LLM', 'RAG', 'Embeddings'],
     githubUrl: 'https://github.com/Honey-Singh716/AI-Powered-Resume-Matching-Job-Aggregation-Platform',
     liveUrl: 'https://ai-resume-matching-job-aggregation.onrender.com/',
+    video: '/videos/recruitai-demo.mp4',
+    poster: '/videos/recruitai-poster.jpg',
     featured: true,
     status: 'completed',
   },
@@ -47,6 +51,8 @@ export const projects: Project[] = [
     tech: ['Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'React', 'TypeScript', 'Docker'],
     githubUrl: 'https://github.com/Honey-Singh716/ResolveX',
     liveUrl: 'https://resolve-x-phi.vercel.app/',
+    video: '/videos/resolvex-demo.mp4',
+    poster: '/videos/resolvex-poster.jpg',
     featured: true,
     status: 'completed',
   },
@@ -59,6 +65,8 @@ export const projects: Project[] = [
     tech: ['Node.js', 'React', 'PostgreSQL', 'pgvector', 'Groq API', 'Transformers.js'],
     githubUrl: 'https://github.com/Honey-Singh716/MindMate-AI',
     liveUrl: 'https://mind-mate-ai-theta.vercel.app',
+    video: '/videos/mindmate-demo.mp4',
+    poster: '/videos/mindmate-poster.jpg',
     featured: true,
     status: 'completed',
   },

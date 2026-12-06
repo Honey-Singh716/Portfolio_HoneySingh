@@ -90,6 +90,8 @@ export const projects: Project[] = [
     tech: ['Python', 'Streamlit', 'scikit-learn', 'Pandas', 'TMDB API', 'NLP', 'Sentiment Analysis'],
     githubUrl: 'https://github.com/Honey-Singh716/Movie_recommender_ai/',
     liveUrl: 'https://movierecommenderai-wrfh7tewswqrappwusrpy7k.streamlit.app/',
+    video: '/videos/movie-recommender-demo.mp4',
+    poster: '/videos/movie-recommender-poster.jpg',
     featured: true,
     status: 'completed',
   },

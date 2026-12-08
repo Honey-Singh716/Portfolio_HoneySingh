@@ -13,10 +13,12 @@ export const profile = {
   showResume: true, // set to false if you want no resume download button
   resumeUrl: '/resume.pdf',
   photo: '/photo.jpg',
+  contactPhoto: '/contact-avatar.jpg',
 
   social: {
     github: 'https://github.com/Honey-Singh716',
     linkedin: 'https://www.linkedin.com/in/honey-singh-in/',
+    instagram: 'https://www.instagram.com/honey.singh.716/', // Update with your actual Instagram URL
     leetcode: 'https://leetcode.com/u/honey-singh_12/',
     kaggle: 'https://www.kaggle.com/honeysingh12coder',
   },

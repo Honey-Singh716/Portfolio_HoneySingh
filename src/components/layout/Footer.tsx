@@ -1,5 +1,5 @@
 // src/components/layout/Footer.tsx
-import { Github, Linkedin, Mail, Code2, BarChart2 } from 'lucide-react';
+import { Github, Linkedin, Instagram, Mail, Code2, BarChart2 } from 'lucide-react';
 import { profile } from '@/data/profile';
 
 export function Footer() {
@@ -8,6 +8,7 @@ export function Footer() {
   const links = [
     { icon: Github, href: profile.social.github, label: 'GitHub' },
     { icon: Linkedin, href: profile.social.linkedin, label: 'LinkedIn' },
+    { icon: Instagram, href: profile.social.instagram, label: 'Instagram' },
     { icon: Code2, href: profile.social.leetcode, label: 'LeetCode' },
     { icon: BarChart2, href: profile.social.kaggle, label: 'Kaggle' },
     { icon: Mail, href: `mailto:${profile.email}`, label: 'Email' },

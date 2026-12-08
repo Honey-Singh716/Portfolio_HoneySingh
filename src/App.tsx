@@ -9,6 +9,7 @@ import { Engineering } from '@/components/sections/Engineering';
 import { SystemInterests } from '@/components/sections/SystemInterests';
 import { Journey } from '@/components/sections/Journey';
 import { CodingProfiles } from '@/components/sections/CodingProfiles';
+import { Certificates } from '@/components/sections/Certificates';
 import { BeyondCode } from '@/components/sections/BeyondCode';
 import { Contact } from '@/components/sections/Contact';
 import { Footer } from '@/components/layout/Footer';
@@ -33,6 +34,7 @@ function App() {
         <SystemInterests />
 <Journey />
         <CodingProfiles />
+        <Certificates />
         <BeyondCode />
         <Contact />
       </main>

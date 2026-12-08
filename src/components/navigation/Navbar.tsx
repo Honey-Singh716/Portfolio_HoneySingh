@@ -12,10 +12,11 @@ const NAV_LINKS = [
   { label: 'Work', href: '#projects' },
   { label: 'Engineering', href: '#engineering' },
   { label: 'Journey', href: '#journey' },
+  { label: 'Certificates', href: '#certificates' },
   { label: 'Contact', href: '#contact' },
 ];
 
-const SECTION_IDS = ['home', 'about', 'projects', 'engineering', 'journey', 'contact'];
+const SECTION_IDS = ['home', 'about', 'projects', 'engineering', 'journey', 'certificates', 'contact'];
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
